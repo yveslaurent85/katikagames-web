@@ -139304,7 +139304,7 @@ m=n.d
 k=i.z
 j=i.Q?i.as:0
 if(m<k*l+j)return n.b}return null},
-aNv(){var s,r,q,p,o,n=this,m=null,l=t.p,k=A.a([B.hK,B.aC,B.axN,B.Z,new A.kE(n.z,n.gqb().length,!1,0,new A.bjq(n),m),n.xQ("Captures payantes",u.y,n.Q,new A.bjr(n))],l)
+aNv(){var s,r,q,p,o,n=this,m=null,l=t.p,k=A.a([B.hK,B.aC,B.axN,B.Z,new A.kE(n.z,n.gqb().length,!0,0,new A.bjq(n),m),n.xQ("Captures payantes",u.y,n.Q,new A.bjr(n))],l)
 if(n.Q){s=A.f(A.b("Montant par capture (minimum 100 FCFA)","Amount per capture (minimum 100 FCFA)"),m,m,B.cd,m)
 r=A.a([],l)
 for(q=0;q<5;++q){p=B.Cc[q]
