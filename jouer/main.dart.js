@@ -126616,7 +126616,7 @@ d=n.r
 c=n.w
 b=n.x
 a=A.C(t.N,t.z)
-if(e==="tchek"&&A.bBU())a.p(0,"useBonus",!0)
+if(A.bBU())a.p(0,"useBonus",!0)
 a.p(0,"game",e)
 a.p(0,"stake",d)
 a.p(0,"maxPlayers",c)
