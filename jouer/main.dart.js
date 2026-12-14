@@ -138644,21 +138644,8 @@ s=q.e
 r=q.c
 r.toString
 A.e7(B.kE,null,new A.b41(q,p,s),r,!0,B.iq,t.H)},
-a9D(a){var s,r,q,p,o="high",n=new A.b3U(),m=this.d.h(0,"rtpRange"),l=t.f.b(m)
-if(l){s=m.h(0,o)
-s=typeof s=="number"?s:0
-r=m.h(0,"low")
-s=Math.abs(s-(typeof r=="number"?r:0))<1.5}else s=!1
-if(s)return A.b(A.e(n.$1(a))+" % sur une pr\xe9diction (il baisse si tu encha\xeenes les gains avant d'encaisser)",A.e(n.$1(a))+"% on a single prediction (it drops as you chain wins before cashing out)")
-if(l){l=m.h(0,"low")
-l=A.e(n.$1(typeof l=="number"?l:0))
-s=m.h(0,o)
-s=A.e(n.$1(typeof s=="number"?s:0))
-r=A.e(n.$1(a))
-q=m.h(0,"low")
-q=A.e(n.$1(typeof q=="number"?q:0))
-p=m.h(0,o)
-return A.b("de "+l+" % \xe0 "+s+" % sur une pr\xe9diction, selon que tu choisis l'option risqu\xe9e ou la plus probable (cible "+r+" %)","from "+q+"% to "+A.e(n.$1(typeof p=="number"?p:0))+"% on a single prediction, depending on whether you pick the risky or the likeliest option (target "+A.e(n.$1(a))+"%)")}return A.e(n.$1(a))+" %"},
+a9D(a){var s=new A.b3U()
+return A.b(A.e(s.$1(a))+" % (constant, m\xeame si tu encha\xeenes les gains)",A.e(s.$1(a))+"% (constant, even if you chain wins)")},
 nv(a){var s=null
 return new A.v(B.aL,A.O(A.a([B.ajI,A.a_(A.f(a,s,s,B.auI,s),1)],t.p),B.t,B.f,B.h,0,s),s)},
 wZ(a,b){var s=null,r=A.P(8)
@@ -138907,12 +138894,9 @@ A.b41.prototype={
 $1(a){return A.Yg(new A.b40(this.a,this.b,this.c),!1,0.8,0.95)},
 $S:136}
 A.b40.prototype={
-$2(a3,a4){var s,r,q,p,o,n,m,l,k="PRESTIGE HIGH & LOW",j=null,i="minStake",h="maxStake",g="reveal",f=A.f(A.b(k,k),j,j,B.m5,j),e=this.a,d=e.nv(A.b("Choisis ta mise puis lance la partie : une premi\xe8re carte est montr\xe9e.","Pick your stake and start: a first card is shown.")),c=e.nv(A.b("La derni\xe8re carte reste sur la table pour la partie suivante (encaissement ou perte). \xab Changer de carte \xbb en tire une nouvelle.","The last card stays on the table for the next game (cash-out or loss). \u201cNew card\u201d draws another one.")),b=e.nv(A.b("Pr\xe9dis si la prochaine carte sera HIGH ou \xe9gale (plus forte ou de m\xeame valeur) ou LOW ou \xe9gale (plus faible ou de m\xeame valeur). Ordre : 2 la plus faible \u2026 As la plus forte.","Predict whether the next card is HIGH or same (higher or equal value) or LOW or same (lower or equal). Order: 2 lowest \u2026 Ace highest.")),a=e.nv(A.b("Bonne pr\xe9diction : ton multiplicateur augmente, tu peux ENCAISSER ou continuer. Mauvaise pr\xe9diction : la mise est perdue.","Right call: your multiplier grows, you can CASH OUT or continue. Wrong call: the stake is lost.")),a0=e.nv(A.b("\xc9galit\xe9 (m\xeame valeur) : la pr\xe9diction est gagn\xe9e, que tu aies choisi HIGH ou LOW.","Tie (same value): the prediction is won, whether you picked HIGH or LOW.")),a1=e.nv(A.b("Sabot de 104 cartes (2 jeux de 52), tirage sans remise. Les cotes sont recalcul\xe9es apr\xe8s chaque carte d'apr\xe8s les cartes restantes.","104-card shoe (2 decks of 52), drawn without replacement. Odds are recalculated after every card from the remaining cards.")),a2=this.b
+$2(a3,a4){var s,r,q,p,o,n,m,l,k="PRESTIGE HIGH & LOW",j=null,i="minStake",h="maxStake",g="reveal",f=A.f(A.b(k,k),j,j,B.m5,j),e=this.a,d=e.nv(A.b("Choisis ta mise puis lance la partie : une premi\xe8re carte est montr\xe9e.","Pick your stake and start: a first card is shown.")),c=e.nv(A.b("La derni\xe8re carte reste sur la table pour la partie suivante (encaissement ou perte). \xab Changer de carte \xbb en tire une nouvelle.","The last card stays on the table for the next game (cash-out or loss). \u201cNew card\u201d draws another one.")),b=e.nv(A.b("Pr\xe9dis si la prochaine carte sera HIGH ou \xe9gale (plus forte ou de m\xeame valeur) ou LOW ou \xe9gale (plus faible ou de m\xeame valeur). Ordre : 2 la plus faible \u2026 As la plus forte.","Predict whether the next card is HIGH or same (higher or equal value) or LOW or same (lower or equal). Order: 2 lowest \u2026 Ace highest.")),a=e.nv(A.b("Bonne pr\xe9diction : ton multiplicateur augmente, tu peux ENCAISSER ou continuer. Mauvaise pr\xe9diction : la mise est perdue.","Right call: your multiplier grows, you can CASH OUT or continue. Wrong call: the stake is lost.")),a0=e.nv(A.b("\xc9galit\xe9 (m\xeame valeur) : la pr\xe9diction est gagn\xe9e, que tu aies choisi HIGH ou LOW.","Tie (same value): the prediction is won, whether you picked HIGH or LOW.")),a1=e.nv(A.b("Chaque carte est tir\xe9e ind\xe9pendamment (comme avec un nombre infini de jeux de 52 cartes) : 13 valeurs \xe9quiprobables, de 2 \xe0 As (l'As est la plus forte). Les cotes ne changent pas avec les cartes d\xe9j\xe0 sorties.","Every card is drawn independently (like an infinite number of 52-card decks): 13 equally likely values, from 2 to Ace (Ace is highest). Odds do not change with cards already drawn.")),a2=this.b
 a2=e.nv(A.b("Retour au joueur (RTP) : "+e.a9D(a2)+". Il agit sur les multiplicateurs, jamais sur les tirages. Le multiplicateur affich\xe9 est toujours celui qui sera pay\xe9.","Return to player (RTP): "+e.a9D(a2)+". It shapes the multipliers, never the draws. The shown multiplier is always the one paid."))
-s=e.d.h(0,"minOdds")
-s=B.c.aw(typeof s=="number"?s:1.05,2)
-r=e.d.h(0,"minOdds")
-s=e.nv(A.b("Cote = RTP \xf7 probabilit\xe9 de gagner (calcul\xe9e sur les cartes restantes). Un choix trop probable (cote sous "+s+"x) ou certain n'est pas propos\xe9. Plus tu encha\xeenes de gains avant d'encaisser, plus le retour moyen baisse.","Odds = RTP \xf7 win probability (from the remaining cards). A choice that is too likely (odds below "+B.c.aw(typeof r=="number"?r:1.05,2)+"x) or certain is not offered. The more wins you chain before cashing out, the lower the average return."))
+s=e.nv(A.b("Cote = 1 \xf7 probabilit\xe9 de gagner. La marge de la maison (RTP) s'applique une seule fois, \xe0 la 1re pr\xe9diction : ensuite chaque gain multiplie ton gain par 1 \xf7 probabilit\xe9, donc le retour reste le m\xeame, quel que soit le nombre de gains encha\xeen\xe9s.","Odds = 1 \xf7 win probability. The house margin (RTP) applies once, on the first prediction: after that each win multiplies your winnings by 1 \xf7 probability, so the return stays the same however many wins you chain."))
 r=e.d.h(0,"maxWin")
 r=typeof r=="number"?B.c.t(r):0
 q=e.d.h(0,i)
