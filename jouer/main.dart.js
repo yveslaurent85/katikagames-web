@@ -43033,7 +43033,7 @@ $iaiR:1}
 A.bue.prototype={
 $1(a){var s=A.eS().b
 s=s==null?null:s.canvasKitBaseUrl
-return(s==null?"https://www.gstatic.com/flutter-canvaskit/95122026668d749d712dbdb069255e7385e5029f/":s)+a},
+return(s==null?"canvaskit/":s)+a},
 $S:44}
 A.X_.prototype={
 k(){if(this.b)return
