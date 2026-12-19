@@ -140204,7 +140204,7 @@ if($.bt)o.push(B.ak8)
 o.push(B.au)
 o.push(r.a2s(A.b("Jouer en ligne","Play online"),A.b("Tous les jeux en ligne","All online games"),B.a44,B.ad8,new A.b3H(r,a)))
 o.push(B.a4)
-o.push(r.a2s(A.b("Pr\xe9sentiel","Face to face"),A.b("Tous les jeux entre amis, sur place","All games on one phone"),B.a41,B.afV,new A.b3I(r,a)))
+o.push(r.a2s(A.b("Jouer en pr\xe9sentiel","Play face to face"),A.b("Tous les jeux entre amis, sur place, sur le m\xeame appareil","All games with friends, on the spot, on the same device"),B.a41,B.afV,new A.b3I(r,a)))
 return A.E(s,A.d8(new A.e7(new A.ay(0,1/0,b.d,1/0),new A.ZJ(A.D(A.a([B.Pq,B.Pw,new A.c1(B.am,s,B.aj,B.p,p,s),new A.w(B.kP,A.D(o,B.j,B.f,B.i,0,B.n),s),B.aoX],q),B.j,B.f,B.i,0,B.n),s),s),s,B.r,s,B.ms,s,B.A),B.l,s,s,B.q2,s,s,s,s,s,s,s,s)},
 $S:867}
 A.b3E.prototype={
