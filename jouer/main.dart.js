@@ -35642,7 +35642,7 @@ case 1:return A.m(q,r)
 case 2:return A.l(o.at(-1),r)}})
 return A.n($async$byn,r)},
 bMF(a,b,c){A.et(B.b7,null,new A.bwA(b,c),a,!0,B.lB,t.H)},
-bKk(a,b,c,d,e,f,g,h,i,j,k){return new A.a6e(b,f,a,k,i,g,h,d,j,e,c,null)},
+bKk(a,b,c,d,e,f,g,h,i,j,k,l){return new A.a6e(f,b,g,a,l,j,h,i,d,k,e,c,null)},
 bZW(){var s,r=J.fg(2,t.QX)
 for(s=0;s<2;++s)r[s]=new A.bw(B.a6,$.af())
 return new A.Pb(A.C(t.S,t.lI),r)},
@@ -35806,7 +35806,7 @@ _.e=c
 _.f=d
 _.r=e
 _.a=f},
-a6e:function a6e(a,b,c,d,e,f,g,h,i,j,k,l){var _=this
+a6e:function a6e(a,b,c,d,e,f,g,h,i,j,k,l,m){var _=this
 _.c=a
 _.d=b
 _.e=c
@@ -35818,7 +35818,8 @@ _.y=h
 _.z=i
 _.Q=j
 _.as=k
-_.a=l},
+_.at=l
+_.a=m},
 Az:function Az(a){this.a=a},
 akm:function akm(a,b){this.a=a
 this.b=b},
@@ -131878,7 +131879,7 @@ s.push(new A.v(B.rq,A.f(r,p,p,A.bj(p,p,o?B.q:B.R,p,p,p,p,p,p,p,p,14,p,p,B.w,p,p,
 return A.a0(A.E(p,A.N(s,B.j,B.f,B.h,0,p),B.l,p,p,new A.O(m,p,l,n,p,p,B.o),p,p,p,p,B.zI,p,p,p),1)},
 C(a){return A.N(A.a([this.aar(0),B.aw,this.aar(1)],t.p),B.j,B.f,B.h,0,null)}}
 A.a6e.prototype={
-ga8M(){switch(this.x){case"repeat":return A.b("M\xeame position 3 fois.","Same position 3 times.")
+ga8M(){switch(this.y){case"repeat":return A.b("M\xeame position 3 fois.","Same position 3 times.")
 case"quiet":return A.b("25 coups de dame sans prise.","25 king moves without a capture.")
 case"cap":return A.b("Limite de 300 coups atteinte.","300-move limit reached.")
 case"nocap4":return A.b("R\xe8gle des 4 coups : 1 dame contre 1 dame, 4 coups sans prise.","4-move rule: 1 king against 1 king, 4 moves without a capture.")
@@ -131886,32 +131887,38 @@ case"nocap8":return A.b("R\xe8gle des 8 coups : 8 coups sans prise en fin de par
 case"nocap25":return A.b("R\xe8gle des 25 coups : 25 coups sans prise en fin de partie.","25-move rule: 25 moves without a capture in the endgame.")
 case"material":return A.b("Un roi contre un roi : nul.","King against king: draw.")
 case"agree":return A.b("Nul accept\xe9 par les deux joueurs.","Draw agreed by both players.")}return""},
-C(a){var s,r,q,p,o,n,m,l,k=this,j=null,i=k.f,h=i.length!==1
-if(h)s=A.b("\ud83e\udd1d Partie nulle","\ud83e\udd1d Draw")
-else{r=k.d
-s=A.b("\ud83c\udfc6 "+r[B.b.gS(i)]+" gagne !","\ud83c\udfc6 "+r[B.b.gS(i)]+" wins!")}i=A.R(18)
+C(a){var s,r,q,p,o,n,m,l,k,j,i=this,h=null,g=i.r,f=g.length!==1
+if(f)s=A.b("\ud83e\udd1d Partie nulle","\ud83e\udd1d Draw")
+else{r=i.e
+s=A.b("\ud83c\udfc6 "+r[B.b.gS(g)]+" gagne !","\ud83c\udfc6 "+r[B.b.gS(g)]+" wins!")}g=A.R(18)
 r=A.F(36,B.d.j()>>>16&255,B.d.j()>>>8&255,B.d.j()&255)
 q=A.aT(B.q,2)
-p=A.a([A.f(s,j,j,B.vL,B.J)],t.p)
-o=k.y
-if(o>=0){n=k.d
-if(k.z){o=n[o]
+p=A.a([A.f(s,h,h,B.vL,B.J)],t.p)
+o=i.z
+if(o>=0){n=i.e
+if(i.Q){o=n[o]
 o=A.b(o+" a perdu au temps.",o+" lost on time.")}else{o=n[o]
-o=A.b(o+" a abandonn\xe9.",o+" gave up.")}p.push(A.f(o,j,j,B.ba,j))}if(k.ga8M().length!==0)p.push(A.f(k.ga8M(),j,j,B.ba,j))
-o=k.c
-if(o!=null)p.push(A.f(o,j,j,B.atb,B.J))
-o=k.d
-n=k.e
-p.push(A.f(o[0]+" "+n[0]+"  \u2013  "+n[1]+" "+o[1],j,j,B.m0,j))
-o=k.r
-if(o>0){if(h)o=A.b(u.cp,"Draw: stakes refunded, no commission.")
-else{n=k.w
+o=A.b(o+" a abandonn\xe9.",o+" gave up.")}p.push(A.f(o,h,h,B.ba,h))}if(i.ga8M().length!==0)p.push(A.f(i.ga8M(),h,h,B.ba,h))
+o=i.d
+if(o!=null)p.push(A.f(o,h,h,B.atb,B.J))
+o=i.e
+n=i.f
+p.push(A.f(o[0]+" "+n[0]+"  \u2013  "+n[1]+" "+o[1],h,h,B.m0,h))
+o=i.w
+if(o>0){if(f)o=A.b(u.cp,"Draw: stakes refunded, no commission.")
+else{n=i.x
 m=n>0
-l=A.i3(m?n:o*2,!1)
-o=A.b("Gain : "+(""+l+" FCFA")+" (commission 5 %)","Prize: "+(""+A.i3(m?n:o*2,!1)+" FCFA")+" (5 % commission)")}p.push(A.f(o,j,j,B.p5,j))}o=k.Q
+l=m?n:o*2
+k=i.c
+l=A.i3(l,k)
+j=k?"7,5":"5"
+o=A.i3(m?n:o*2,k)
+n=k?"7.5":"5"
+n=A.b("Gain : "+(""+l+" FCFA")+" (commission "+j+" %)","Prize: "+(""+o+" FCFA")+" ("+n+"% commission)")
+o=n}p.push(A.f(o,h,h,B.p5,h))}o=i.as
 if(o>0){o=""+o+" FCFA"
-p.push(A.f(A.b("\ud83c\udfb0 Jackpot gagn\xe9 : "+o,"\ud83c\udfb0 Jackpot won: "+o),j,j,B.fu,j))}p.push(k.as)
-return A.E(j,A.D(p,B.j,B.f,B.h,0,B.n),B.l,j,j,new A.O(r,j,q,i,j,j,B.o),j,j,j,B.cl,B.aI,j,j,1/0)}}
+p.push(A.f(A.b("\ud83c\udfb0 Jackpot gagn\xe9 : "+o,"\ud83c\udfb0 Jackpot won: "+o),h,h,B.fu,h))}p.push(i.at)
+return A.E(h,A.D(p,B.j,B.f,B.h,0,B.n),B.l,h,h,new A.O(r,h,q,g,h,h,B.o),h,h,h,B.cl,B.aI,h,h,1/0)}}
 A.Az.prototype={
 Sx(a,b){var s,r,q
 if($.bt){s=$.x
@@ -132416,7 +132423,7 @@ i=e.CW
 h=e.gaym()
 g=e.r
 f=A.cI(d,d,B.Y,d,d,d,d,d,d,B.d,d,d,d,d,d,d,d,d,d,d)
-q.push(A.fI(0,A.E(B.F,new A.e7(B.xl,A.d9(A.bKk(n,h,new A.v(B.bP,A.dg(A.f(A.b("Terminer","Finish"),d,d,d,d),new A.aXC(a),f),d),j,g,o,0,k,l,i,m),d,B.r,B.aS,d,d,B.A),d),B.l,B.aB,d,d,d,d,d,d,d,d,d,d)))}return A.xp(s,new A.od(r,new A.c1(B.am,d,B.aj,B.p,q,d),p,d),new A.aXD(a),t.K)}}
+q.push(A.fI(0,A.E(B.F,new A.e7(B.xl,A.d9(A.bKk(n,h,new A.v(B.bP,A.dg(A.f(A.b("Terminer","Finish"),d,d,d,d),new A.aXC(a),f),d),j,g,!0,o,0,k,l,i,m),d,B.r,B.aS,d,d,B.A),d),B.l,B.aB,d,d,d,d,d,d,d,d,d,d)))}return A.xp(s,new A.od(r,new A.c1(B.am,d,B.aj,B.p,q,d),p,d),new A.aXD(a),t.K)}}
 A.aXE.prototype={
 $1(a){return this.a.aPp()},
 $S:15}
@@ -134536,7 +134543,7 @@ if(k&&!s.a.e)c9.push(A.a0(new A.P7(s.a.d,r,d6),1))
 if(k&&!s.a.e)c9.push(B.aK)
 k=A.cI(d6,d6,B.Y,d6,d6,d6,d6,d6,d6,B.d,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6)
 c9.push(A.a0(A.dg(A.f(A.b("Terminer","Finish"),d6,d6,d6,d6),new A.aYG(s,n,e0),k),1))
-q.push(A.fI(0,A.E(B.F,new A.e7(B.xl,A.d9(A.bKk(j,d2,new A.v(B.bP,A.N(c9,B.j,B.f,B.h,0,d6),d6),a6,d3,h,a5,b2,a3,d1,i),d6,B.r,B.aS,d6,d6,B.A),d6),B.l,B.aB,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6)))}return A.xp(m,new A.od(b3,new A.c1(B.am,d6,B.aj,B.p,q,d6),d0,d6),new A.aYH(e0),t.K)},
+q.push(A.fI(0,A.E(B.F,new A.e7(B.xl,A.d9(A.bKk(j,d2,new A.v(B.bP,A.N(c9,B.j,B.f,B.h,0,d6),d6),a6,d3,!1,h,a5,b2,a3,d1,i),d6,B.r,B.aS,d6,d6,B.A),d6),B.l,B.aB,d6,d6,d6,d6,d6,d6,d6,d6,d6,d6)))}return A.xp(m,new A.od(b3,new A.c1(B.am,d6,B.aj,B.p,q,d6),d0,d6),new A.aYH(e0),t.K)},
 $S:92}
 A.aYy.prototype={
 $0(){return new A.kV(null,A.e(this.a),!0,null)},
